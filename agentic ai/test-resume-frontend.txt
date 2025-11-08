@@ -1,0 +1,47 @@
+SARAH CHEN
+Frontend Developer
+Email: sarah.chen@email.com | Phone: (555) 234-5678
+LinkedIn: linkedin.com/in/sarahchen | GitHub: github.com/sarahchen
+
+PROFESSIONAL SUMMARY
+Creative and detail-oriented Frontend Developer with 3 years of experience building responsive and user-friendly web applications. Passionate about creating beautiful user interfaces and delivering exceptional user experiences. Strong focus on modern JavaScript frameworks and CSS architecture.
+
+TECHNICAL SKILLS
+Languages: JavaScript, HTML5, CSS3, TypeScript
+Frameworks: React, Vue.js, Angular
+Styling: Sass, Tailwind CSS, Bootstrap, Material-UI
+Tools: Git, Webpack, npm, Figma, Adobe XD
+Testing: Jest, React Testing Library
+Other: Responsive Design, Web Accessibility (WCAG), REST APIs
+
+PROFESSIONAL EXPERIENCE
+
+Frontend Developer | Creative Solutions Inc.
+June 2022 - Present
+- Developed and maintained customer-facing web applications using React and TypeScript
+- Collaborated with UX designers to implement pixel-perfect designs
+- Improved website performance by 40% through code optimization and lazy loading
+- Implemented responsive designs that work seamlessly across all devices
+- Conducted code reviews and mentored junior developers
+
+Junior Frontend Developer | Tech Startup Co.
+January 2021 - May 2022
+- Built reusable React components for the company's design system
+- Integrated RESTful APIs to display dynamic content
+- Worked in Agile sprints with cross-functional teams
+- Fixed bugs and improved code quality based on user feedback
+- Participated in daily stand-ups and sprint planning meetings
+
+EDUCATION
+Bachelor of Science in Computer Science
+State University, 2020
+GPA: 3.7/4.0
+
+PROJECTS
+- Portfolio Website: Built a responsive personal portfolio using React and Tailwind CSS
+- E-commerce Dashboard: Created an admin dashboard with data visualization using Chart.js
+- Weather App: Developed a weather application consuming external APIs
+
+CERTIFICATIONS
+- React Developer Certification, 2023
+- JavaScript Algorithms and Data Structures, freeCodeCamp, 2021

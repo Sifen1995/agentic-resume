@@ -1,0 +1,49 @@
+JOHN DOE
+Software Engineer
+Email: john.doe@email.com | Phone: (555) 123-4567 | LinkedIn: linkedin.com/in/johndoe
+
+SUMMARY
+Passionate software engineer with 5 years of experience building web applications. Strong background in JavaScript and Python development. Proven track record of delivering high-quality code and collaborating with cross-functional teams.
+
+EXPERIENCE
+
+Software Engineer | TechCorp Inc. | Jan 2021 - Present
+• Developed and maintained web applications using JavaScript and Node.js
+• Worked with databases including MySQL and MongoDB
+• Participated in code reviews and agile development processes
+• Collaborated with designers and product managers on feature development
+• Wrote unit tests and documentation for codebase
+
+Junior Developer | StartupXYZ | Jun 2019 - Dec 2020
+• Built responsive user interfaces with HTML, CSS, and vanilla JavaScript
+• Implemented REST APIs using Express.js framework
+• Debugged and fixed issues in production environment
+• Contributed to team meetings and sprint planning
+• Assisted senior developers with various projects
+
+EDUCATION
+
+Bachelor of Science in Computer Science
+State University | Graduated May 2019
+
+TECHNICAL SKILLS
+Programming Languages: JavaScript, Python, HTML, CSS
+Frameworks: Node.js, Express.js
+Databases: MySQL, MongoDB
+Tools: Git, VS Code, Postman
+Other: Agile/Scrum, REST APIs
+
+PROJECTS
+
+Personal Portfolio Website
+• Created a responsive portfolio site showcasing projects
+• Implemented contact form and interactive elements
+• Deployed using GitHub Pages
+
+Weather Dashboard
+• Built a weather application using public API
+• Displays current weather and 5-day forecast
+• Used vanilla JavaScript for all functionality
+
+CERTIFICATIONS
+• JavaScript Fundamentals Certificate - Online Learning Platform (2020)
